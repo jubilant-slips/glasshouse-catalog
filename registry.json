@@ -54,6 +54,25 @@
       "kind": "nosignal",
       "id": "sleepy-cat",
       "path": "packages/nosignals/sleepy-cat"
+    },
+    {
+      "kind": "launcher",
+      "id": "dock",
+      "repo": "jubilant-slips/glasshouse-dock-launcher",
+      "tag": "v1.1.1",
+      "downloadUrl": "https://github.com/jubilant-slips/glasshouse-dock-launcher/releases/download/v1.1.1/glasshouse-dock-launcher.zip",
+      "sha256": "7a7fae9170e0841de7062fae7c2cd8dc8502b573957e2cfb6a8878a5c6a71b76",
+      "author": "jubilant-slips",
+      "license": "MIT",
+      "version": "1.1.1",
+      "name": {
+        "en": "Dock"
+      },
+      "description": {
+        "en": "A calm home screen: one row of big tiles for your apps and inputs over a public-domain painting, a colour or a gradient, with the clock, date and weather. Four styles, and settings with the remote or on a phone."
+      },
+      "previewUrl": "https://raw.githubusercontent.com/jubilant-slips/glasshouse-dock-launcher/v1.1.1/docs/images/hero.jpg",
+      "size": 25961534
     }
   ]
 }
