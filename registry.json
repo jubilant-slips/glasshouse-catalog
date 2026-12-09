@@ -59,20 +59,20 @@
       "kind": "launcher",
       "id": "mantel",
       "repo": "jubilant-slips/mantel",
-      "tag": "v2.1.0",
-      "downloadUrl": "https://github.com/jubilant-slips/mantel/releases/download/v2.1.0/mantel.zip",
-      "sha256": "4e4087c55710d0bdb85efc05812fc424794599c071987a4ec05319144896bd10",
+      "tag": "v2.1.1",
+      "downloadUrl": "https://github.com/jubilant-slips/mantel/releases/download/v2.1.1/mantel.zip",
+      "sha256": "755d8f4e129b94ff759d07b930027508a45097c2bc7a36063ea01151e099bd31",
       "author": "jubilant-slips",
       "license": "MIT",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "name": {
         "en": "Mantel"
       },
       "description": {
         "en": "A calm Home screen: your apps and inputs in one row over a painting, with the clock and the weather. 83 public-domain pictures, five ready-made Looks, quiet mode for OLED, and settings on the TV or a phone."
       },
-      "previewUrl": "https://raw.githubusercontent.com/jubilant-slips/mantel/v2.1.0/docs/images/hero.jpg",
-      "size": 37991317
+      "previewUrl": "https://raw.githubusercontent.com/jubilant-slips/mantel/v2.1.1/docs/images/hero.jpg",
+      "size": 37992408
     }
   ]
 }
