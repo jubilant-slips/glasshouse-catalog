@@ -54,6 +54,25 @@
       "kind": "nosignal",
       "id": "sleepy-cat",
       "path": "packages/nosignals/sleepy-cat"
+    },
+    {
+      "kind": "launcher",
+      "id": "mantel",
+      "repo": "jubilant-slips/mantel",
+      "tag": "v2.0.0",
+      "downloadUrl": "https://github.com/jubilant-slips/mantel/releases/download/v2.0.0/mantel.zip",
+      "sha256": "27fce235c5b415c44d88bf5b592eec224dcd8461dfc98f4a8dff0fff56cbb8ca",
+      "author": "jubilant-slips",
+      "license": "MIT",
+      "version": "2.0.0",
+      "name": {
+        "en": "Mantel"
+      },
+      "description": {
+        "en": "A calm Home screen: your apps and inputs in one row over a painting, with the clock and the weather. 83 public-domain pictures, five ready-made Looks, quiet mode for OLED, and settings on the TV or a phone."
+      },
+      "previewUrl": "https://raw.githubusercontent.com/jubilant-slips/mantel/v2.0.0/docs/images/hero.jpg",
+      "size": 37988842
     }
   ]
 }
